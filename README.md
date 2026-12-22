@@ -24,9 +24,21 @@ https://github.com/ma13ro/gnarly-board-releases
 ## Tips
 
 - **Swipe** across the letters to type a word. It learns your words as you go, so it gets better after a few days.
-- **Hold the space bar** to talk.
-- **▦** (top left) opens the menu: memos, translator, clipboard, themes, Swipe Sprint and more.
+- **Hold the space bar** (gnarly) to talk. **Swipe ⏎ down** to send.
+- **▦** (top left) opens the menu: memos, translator, calculator, clipboard, themes, Swipe Sprint, gamepad and more.
 - If a swiped word keeps coming out wrong, grab the middle suggestion, type the right word, and swipe it 3 times to teach it.
+- **Swipe Sprint** (in the menu) is a quick practice game. Its word stats show each word's swipe shape, and you can train a word right there.
+- **Floating gnarly:** a small gnarly bar stays on screen when no keyboard is up. Tap it for your memo, hold it to ask a search engine or AI app, drag it anywhere. Android asks you to allow "Display over other apps" the first time. Turn it off with ▦ → Pill.
+
+## Gamepad and keys for any game (optional, advanced)
+
+In the gnarly board app's settings, **🕹 gnarly pad** puts a floating gamepad or your keyboard keys over any game, and games see them as a real controller and keyboard. It needs the free [Shizuku](https://shizuku.rikka.app/) app:
+
+1. Wi-Fi on. Settings → About phone → Software information → tap **Build number** 7 times.
+2. Settings → Developer options → turn on **Wireless debugging**.
+3. In Shizuku, tap **Pairing**. Then in Wireless debugging tap **Pair device with pairing code**, and type the code into Shizuku's notification.
+4. In Shizuku, tap **Start**. (After restarting your phone, turn Wireless debugging on and tap Start again.)
+5. In gnarly board's settings, under 🕹 gnarly pad: **Allow**, **Start the controller**, **Show the floating pad**.
 
 ## Something wrong?
 
