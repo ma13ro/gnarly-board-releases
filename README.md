@@ -27,7 +27,7 @@ https://github.com/ma13ro/gnarly-board-releases
 - **Hold the space bar** (gnarly) to talk. **Swipe ⏎ down** to send.
 - **▦** (top left) opens the menu: memos, translator, calculator, clipboard, themes, Swipe Sprint, gamepad and more.
 - **Prop keys** (in the menu, new and experimental) is a different way to type: press the centre, slide across a fan of letters, let go on the one you want. Tap the centre for a space, and **⌨** to go back to normal keys.
-- **Profiles** (in the menu): tap one to switch how the whole keyboard looks and sits, hold one to update it to how things are now.
+- **Profiles** (in the menu): ＋ New saves how the whole keyboard looks and sits, tap one to switch to it, hold one to update or delete it.
 - If a swiped word keeps coming out wrong, grab the middle suggestion, type the right word, and swipe it 3 times to teach it.
 - **Swipe Sprint** (in the menu) is a quick practice game. Its word stats show each word's swipe shape, and you can train a word right there.
 - **Floating gnarly:** a small gnarly bar stays on screen when no keyboard is up. Tap it for your memo, hold it to ask a search engine or AI app, drag it anywhere. Android asks you to allow "Display over other apps" the first time. Turn it off with ▦ → Pill.
