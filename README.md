@@ -26,10 +26,11 @@ https://github.com/ma13ro/gnarly-board-releases
 - **Swipe** across the letters to type a word. It learns your words as you go, so it gets better after a few days.
 - **Hold the space bar** (gnarly) to talk. **Swipe ⏎ down** to send.
 - **▦** (top left) opens the menu: memos, translator, calculator, clipboard, themes, Swipe Sprint, gamepad and more.
+- **Slide on the space bar** to change the word you just typed: right for other guesses, left for endings, up for words near it in the alphabet. A list pops up; let go on the one you want.
 - **Drag left from ⌫** to delete whole words. The further you drag, the faster they go; back near ⌫ pauses.
 - **Pull down on the space bar** to put the keyboard and any open memo away. Tap the floating gnarly pill to bring them back.
 - **Attach the memo:** drag the floating memo by its bar to the top edge of the keyboard and it clicks on and moves with it. Pull it away to take it off. **Tap the bar** to save and close the memo.
-- **Marking up a screenshot:** tap anything you've drawn to pick it up, then drag it or pull its handles. **✂ Cut out** lifts a part of the screen so you can move it somewhere else. Two fingers zoom.
+- **Marking up a screenshot:** tap anything you've drawn to pick it up, then drag it or pull its handles. **✂ Cut out** lifts a part of the screen, marks and all. Its handles change the cut; drag it to move it. Two fingers zoom.
 - **Prop keys** (in the menu, new and experimental) is a different way to type: press the centre, slide across a fan of letters, let go on the one you want. Tap the centre for a space, and **⌨** to go back to normal keys.
 - **gnarly prop** (first tile in ▦, or hold the app icon): build your own prop for the keyboard or the floating gnarly, and save it straight into use. **Map** picks what each blade and fin does. **Unlock** changes how it looks and feels. **Wrap** shapes a fan's zones to the way your own thumb sweeps.
 - **Profiles** (in the menu): ＋ New saves how the whole keyboard looks and sits, tap one to switch to it, hold one to update or delete it.
