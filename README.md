@@ -30,9 +30,9 @@ https://github.com/ma13ro/gnarly-board-releases
 - **Attach the memo:** drag the floating memo by its bar to the top edge of the keyboard and it clicks on and moves with it. Pull it away to take it off. **Tap the bar** to save and close the memo.
 - **Marking up a screenshot:** tap anything you've drawn to pick it up, then drag it or pull its handles. **✂ Cut out** lifts a part of the screen so you can move it somewhere else. Two fingers zoom.
 - **Prop keys** (in the menu, new and experimental) is a different way to type: press the centre, slide across a fan of letters, let go on the one you want. Tap the centre for a space, and **⌨** to go back to normal keys.
-- **gnarly prop** (in the gnarly board app): build your own prop for the keyboard or the floating gnarly, and save it straight into use. **Map** picks what each blade and fin does. **Unlock** changes how it looks and feels. **Wrap** shapes a fan's zones to the way your own thumb sweeps.
+- **gnarly prop** (first tile in ▦, or hold the app icon): build your own prop for the keyboard or the floating gnarly, and save it straight into use. **Map** picks what each blade and fin does. **Unlock** changes how it looks and feels. **Wrap** shapes a fan's zones to the way your own thumb sweeps.
 - **Profiles** (in the menu): ＋ New saves how the whole keyboard looks and sits, tap one to switch to it, hold one to update or delete it.
-- If a swiped word keeps coming out wrong, grab the middle suggestion, type the right word, and swipe it 3 times to teach it.
+- If a swiped word keeps coming out wrong, grab the middle suggestion, type the right word, and swipe it twice to teach it.
 - **Swipe Sprint** (in the menu) is a quick practice game. Its word stats show each word's swipe shape, and you can train a word right there.
 - **Floating gnarly:** a small gnarly bar stays on screen when no keyboard is up. Tap it for your memo, hold it to ask a search engine or AI app. **Slide on it** and a prop opens: cross a fan, let go on an app, a screenshot, back, quick settings, the torch and so on. To move it, pick ✥ on the prop, then drag. Back, recent apps and the like need gnarly board turned on in Accessibility settings. Android asks you to allow "Display over other apps" the first time. Turn it off with ▦ → Pill.
 
