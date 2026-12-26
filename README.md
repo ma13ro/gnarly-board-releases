@@ -25,7 +25,7 @@ https://github.com/ma13ro/gnarly-board-releases
 
 - **Swipe** across the letters to type a word. It learns your words as you go, so it gets better after a few days.
 - **Hold the space bar** (gnarly) to talk. **Swipe ⏎ down** to send, in any app. If the app only has its own Send button, gnarly board presses it for you (turn gnarly board on in Accessibility settings for that).
-- **▦** (top left) opens the menu: memos, translator, calculator, clipboard, themes, Swipe Sprint, gamepad and more.
+- **▦** (top left) opens the menu: memos, translator, calculator, clipboard, themes, Swipe Sprint, gamepad and more. Hold **Type log** there to open the folder your logs are saved in.
 - **Slide on the space bar** to fix or move: **left** moves the cursor a word at a time (back right in the same slide to return), **right** gives the word's endings and then other guesses, **up** gives words near it in the alphabet. A list pops up; let go on the one you want. If your thumb covers it, switch its side in the gnarly board app → **Word list**.
 - **Drag left from ⌫** to delete whole words. The further you drag, the faster they go; back near ⌫ pauses.
 - **Pull down on the space bar** to put the keyboard and any open memo away. Tap the floating gnarly pill to bring them back.
@@ -35,7 +35,7 @@ https://github.com/ma13ro/gnarly-board-releases
 - **gnarly prop** (first tile in ▦, or hold the app icon): build your own prop for the keyboard or the floating gnarly, and save it straight into use. **Map** picks what each blade and fin does. **Unlock** changes how it looks and feels. **Templates** reshape just the fan you're on. **Wrap** shapes a fan's zones to the way your own thumb sweeps.
 - **Profiles** (in the menu): ＋ New saves how the whole keyboard looks and sits, tap one to switch to it, hold one to update or delete it.
 - If a swiped word keeps coming out wrong, grab the middle suggestion, type the right word, and swipe it twice to teach it.
-- **Swipe Sprint** (in the menu) is a quick practice game. Its word stats show each word's swipe shape, and you can train a word right there.
+- **Swipe Sprint** (in the menu) is a quick practice game. Its word stats show each word's swipe shape, and you can train a word right there. In the gnarly board app it's under **Words and Swipe Sprint**, with your word lists.
 - **Floating gnarly:** a small gnarly bar stays on screen when no keyboard is up. Tap it for your memo, hold it to ask a search engine or AI app. **Slide on it** and a prop opens: cross a fan, let go on an app, a screenshot, back, quick settings, the torch and so on. To move it, pick ✥ on the prop, then drag. Back, recent apps and the like need gnarly board turned on in Accessibility settings. Android asks you to allow "Display over other apps" the first time. Turn it off with ▦ → Pill.
 
 ## Gamepad and keys for any game (optional, advanced)
