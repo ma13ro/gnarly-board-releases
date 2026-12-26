@@ -24,7 +24,7 @@ https://github.com/ma13ro/gnarly-board-releases
 ## Tips
 
 - **Swipe** across the letters to type a word. It learns your words as you go, so it gets better after a few days.
-- **Hold the space bar** (gnarly) to talk. **Swipe ⏎ down** to send.
+- **Hold the space bar** (gnarly) to talk. **Swipe ⏎ down** to send, in any app. If the app only has its own Send button, gnarly board presses it for you (turn gnarly board on in Accessibility settings for that).
 - **▦** (top left) opens the menu: memos, translator, calculator, clipboard, themes, Swipe Sprint, gamepad and more.
 - **Slide on the space bar** to fix or move: **left** moves the cursor a word at a time (back right in the same slide to return), **right** gives the word's endings and then other guesses, **up** gives words near it in the alphabet. A list pops up; let go on the one you want. If your thumb covers it, switch its side in the gnarly board app → **Word list**.
 - **Drag left from ⌫** to delete whole words. The further you drag, the faster they go; back near ⌫ pauses.
