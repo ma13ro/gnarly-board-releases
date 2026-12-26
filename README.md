@@ -27,7 +27,7 @@ https://github.com/ma13ro/gnarly-board-releases
 - **Hold the space bar** (gnarly) to talk. **Swipe ⏎ down** to send.
 - **▦** (top left) opens the menu: memos, translator, calculator, clipboard, themes, Swipe Sprint, gamepad and more.
 - **Pull down on the space bar** to put the keyboard and any open memo away. Tap the floating gnarly pill to bring them back.
-- **Attach the memo:** drag the floating memo by its bar to the top edge of the keyboard and it clicks on and moves with it. Pull it away to take it off.
+- **Attach the memo:** drag the floating memo by its bar to the top edge of the keyboard and it clicks on and moves with it. Pull it away to take it off. **Tap the bar** to save and close the memo.
 - **Marking up a screenshot:** tap anything you've drawn to pick it up, then drag it or pull its handles. **✂ Cut out** lifts a part of the screen so you can move it somewhere else. Two fingers zoom.
 - **Prop keys** (in the menu, new and experimental) is a different way to type: press the centre, slide across a fan of letters, let go on the one you want. Tap the centre for a space, and **⌨** to go back to normal keys.
 - **gnarly prop** (in the gnarly board app): build your own prop for the keyboard or the floating gnarly, and save it straight into use. **Wrap** shapes a fan's zones to the way your own thumb sweeps.
