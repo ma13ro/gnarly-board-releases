@@ -26,6 +26,7 @@ https://github.com/ma13ro/gnarly-board-releases
 - **Swipe** across the letters to type a word. It learns your words as you go, so it gets better after a few days.
 - **Hold the space bar** (gnarly) to talk. **Swipe ⏎ down** to send.
 - **▦** (top left) opens the menu: memos, translator, calculator, clipboard, themes, Swipe Sprint, gamepad and more.
+- **Drag left from ⌫** to delete whole words. The further you drag, the faster they go; back near ⌫ pauses.
 - **Pull down on the space bar** to put the keyboard and any open memo away. Tap the floating gnarly pill to bring them back.
 - **Attach the memo:** drag the floating memo by its bar to the top edge of the keyboard and it clicks on and moves with it. Pull it away to take it off. **Tap the bar** to save and close the memo.
 - **Marking up a screenshot:** tap anything you've drawn to pick it up, then drag it or pull its handles. **✂ Cut out** lifts a part of the screen so you can move it somewhere else. Two fingers zoom.
