@@ -26,6 +26,7 @@ https://github.com/ma13ro/gnarly-board-releases
 - **Swipe** across the letters to type a word. It learns your words as you go, so it gets better after a few days.
 - **Hold the space bar** (gnarly) to talk. **Swipe ⏎ down** to send.
 - **▦** (top left) opens the menu: memos, translator, calculator, clipboard, themes, Swipe Sprint, gamepad and more.
+- **Pull down on the space bar** to put the keyboard and any open memo away. Tap the floating gnarly pill to bring them back.
 - **Prop keys** (in the menu, new and experimental) is a different way to type: press the centre, slide across a fan of letters, let go on the one you want. Tap the centre for a space, and **⌨** to go back to normal keys.
 - **Profiles** (in the menu): ＋ New saves how the whole keyboard looks and sits, tap one to switch to it, hold one to update or delete it.
 - If a swiped word keeps coming out wrong, grab the middle suggestion, type the right word, and swipe it 3 times to teach it.
