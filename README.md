@@ -25,10 +25,11 @@ https://github.com/ma13ro/gnarly-board-releases
 
 - **Swipe** across the letters to type a word. It learns your words as you go, so it gets better after a few days.
 - **Hold the space bar** (gnarly) to talk. **Swipe ⏎ down** to send, in any app. If the app only has its own Send button, gnarly board presses it for you (turn gnarly board on in Accessibility settings for that).
-- **▦** (top left) opens the menu: memos, translator, calculator, clipboard, themes, Swipe Sprint, gamepad and more. Hold **Type log** there to open the folder your logs are saved in.
+- **Swipe down on the space bar** and a row comes out under the keys: ▦ menu, 📝 memo, ✂ clip, ⎘ clipboard, and (floating) the bar to drag the keyboard by. Tap its middle to put it away.
+- **▦** opens the menu: memos, translator, calculator, clipboard, themes, Swipe Sprint, gamepad and more. Hold **Type log** there to open the folder your logs are saved in.
 - **Slide on the space bar** to fix or move: **left** moves the cursor a word at a time (back right in the same slide to return), **right** gives the word's endings and then other guesses, **up** gives words near it in the alphabet. A list pops up; let go on the one you want. If your thumb covers it, switch its side in the gnarly board app → **Word list**.
 - **Drag left from ⌫** to delete whole words. The further you drag, the faster they go; back near ⌫ pauses.
-- **Pull down on the space bar** to put the keyboard and any open memo away. To get the memo back, tap the floating gnarly pill, then Memo.
+- **Swipe down on the space bar again**, with that row out, to put the keyboard and any open memo away. To get the memo back, tap the floating gnarly pill, then Memo.
 - **Attach the memo:** drag the floating memo by its bar to the top edge of the keyboard and it clicks on and moves with it. Pull it away to take it off, or turn this off in the gnarly board app → **Memo and Ask**. **Tap the bar** to save and close the memo.
 - **Marking up a screenshot:** tap anything you've drawn to pick it up, then drag it or pull its handles. **✂ Cut / copy:** drag a box round something, then drag that part where you want it. **Cut** takes it out, **Copy** leaves the original too; the dots change the box. Pick it up again whenever you like. 🗑 removes the item you've picked; the crossed-out page next to ✕ deletes the whole screenshot (it asks first). Two fingers zoom.
 - **Prop keys** (in the menu, new and experimental) is a different way to type: press the centre, slide across a fan of letters, let go on the one you want. Tap the centre for a space, and **⌨** to go back to normal keys.
